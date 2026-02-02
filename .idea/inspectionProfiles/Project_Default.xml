@@ -1,0 +1,30 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="17">
+            <item index="0" class="java.lang.String" itemvalue="six" />
+            <item index="1" class="java.lang.String" itemvalue="git-filter-repo" />
+            <item index="2" class="java.lang.String" itemvalue="cffi" />
+            <item index="3" class="java.lang.String" itemvalue="cryptography" />
+            <item index="4" class="java.lang.String" itemvalue="packaging" />
+            <item index="5" class="java.lang.String" itemvalue="pycairo" />
+            <item index="6" class="java.lang.String" itemvalue="setuptools" />
+            <item index="7" class="java.lang.String" itemvalue="MarkupSafe" />
+            <item index="8" class="java.lang.String" itemvalue="pycparser" />
+            <item index="9" class="java.lang.String" itemvalue="PyGObject" />
+            <item index="10" class="java.lang.String" itemvalue="pydispatch" />
+            <item index="11" class="java.lang.String" itemvalue="pyOpenSSL" />
+            <item index="12" class="java.lang.String" itemvalue="colorama" />
+            <item index="13" class="java.lang.String" itemvalue="typing_extensions" />
+            <item index="14" class="java.lang.String" itemvalue="PyDispatcher" />
+            <item index="15" class="java.lang.String" itemvalue="Mako" />
+            <item index="16" class="java.lang.String" itemvalue="Markdown" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

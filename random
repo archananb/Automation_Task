@@ -1,0 +1,43 @@
+import re
+from playwright.sync_api import Playwright, sync_playwright, expect
+
+
+def run(playwright: Playwright) -> None:
+    browser = playwright.chromium.launch(headless=False)
+    context = browser.new_context()
+    page = context.new_page()
+    page.goto("https://www.google.com/?zx=1769304096104&no_sw_cr=1")
+    page.get_by_role("combobox", name="Search").click()
+    page.get_by_role("combobox", name="Search").fill("playwright ")
+    page.get_by_role("combobox", name="Search").press("ArrowDown")
+    page.goto("https://www.google.com/?zx=1769304096104&no_sw_cr=1")
+    page.get_by_role("combobox", name="Search").click()
+    page.get_by_role("combobox", name="Search").fill("playwright autom")
+    page.get_by_role("combobox", name="Search").press("ArrowDown")
+    page.locator("iframe[name=\"a-g488fxfqos0j\"]").content_frame.get_by_role("checkbox", name="I'm not a robot").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"6\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"10\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"2\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.get_by_role("button", name="Next").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"1\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"6\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"5\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"9\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"10\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"2\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.get_by_role("button", name="Verify").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"1\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"4\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"3\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.locator("[id=\"8\"]").click()
+    page.locator("iframe[name=\"c-g488fxfqos0j\"]").content_frame.get_by_role("button", name="Verify").click()
+    page.get_by_role("link", name="Playwright: Fast and reliable end-to-end testing for modern ... Playwright").click()
+
+    # ---------------------
+    context.close()
+    browser.close()
+
+
+with sync_playwright() as playwright:
+    run(playwright)
